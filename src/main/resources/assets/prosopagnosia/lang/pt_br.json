@@ -1,0 +1,17 @@
+{
+  "key.categories.prosopagnosia": "Prosopagnosia",
+  "key.prosopagnosia.toggle": "Ligar/desligar simulação",
+  "prosopagnosia.on": "Simulação de prosopagnosia ligada",
+  "prosopagnosia.off": "Simulação de prosopagnosia desligada",
+  "prosopagnosia.looking": "Procurando pistas...",
+  "prosopagnosia.title": "Quem é essa pessoa?",
+  "prosopagnosia.head": "Cabeça: %s",
+  "prosopagnosia.chest": "Tronco: %s",
+  "prosopagnosia.legs": "Pernas: %s",
+  "prosopagnosia.feet": "Pés: %s",
+  "prosopagnosia.hand": "Na mão: %s",
+  "prosopagnosia.job": "Ocupação: %s",
+  "prosopagnosia.sneaking": "Está agachada",
+  "prosopagnosia.sprinting": "Está correndo",
+  "prosopagnosia.none": "Nenhuma pista além do cabelo e da roupa"
+}
